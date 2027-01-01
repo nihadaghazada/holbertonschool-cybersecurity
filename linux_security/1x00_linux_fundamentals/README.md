@@ -11,3 +11,7 @@
 ## Task 2: Content Mining
 - `2-grep_secrets.sh` lists files containing `password =`.
 - `2-flag.txt` contains the secret found on the remote machine.
+
+## Task 3: The Piping Logic
+- `3-stats.sh` shows which user owns the most files in a directory.
+- `3-flag.txt` contains the flag for this task.
