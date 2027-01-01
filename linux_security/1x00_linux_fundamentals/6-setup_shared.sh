@@ -1,2 +1,2 @@
 #!/bin/bash
-mkdir -p "$1" && chgrp "$2" "$1" && chmod 3775 "$1"
+sudo mkdir -p "$1" && sudo chgrp "$2" "$1" && sudo chmod 3775 "$1"
