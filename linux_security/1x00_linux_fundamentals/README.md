@@ -7,3 +7,7 @@
 ## Task 1: The Needle in the Haystack
 - `1-find_complex.sh` finds a recent file over 1M that is not a .gz archive.
 - `1-flag.txt` contains the flag for this task.
+
+## Task 2: Content Mining
+- `2-grep_secrets.sh` lists files containing `password =`.
+- `2-flag.txt` contains the secret found on the remote machine.
