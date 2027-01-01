@@ -15,3 +15,7 @@
 ## Task 3: The Piping Logic
 - `3-stats.sh` shows which user owns the most files in a directory.
 - `3-flag.txt` contains the flag for this task.
+
+## Task 4: The SUID Audit
+- `4-suid_hunter.sh` lists files with the SUID bit set.
+- `4-flag.txt` contains the flag for this task.
